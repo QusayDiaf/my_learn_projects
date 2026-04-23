@@ -1,0 +1,23 @@
+<p>app-home works!</p>
+<h1><>Welcome<></h1>
+<br>
+<div class="btn">
+    <!-- <button class="btn btn-danger" (click)="show()">click</button> -->
+</div>
+<input type="text"class="form-control" (keydown)="alert()">
+<!-- two way data binding [(this method call banan method)]-->
+<input type="text" placeholder="serch" [(ngModel)]="serchinput">
+<p>{{serchinput}}</p>
+<p [ngClass]="{'trueonly' :isActive}">kies</p>
+<p [ngClass]="{trueeonly : isActive}">kosay</p>
+<p [ngClass]="{'bg-danger' : isActive && trueeonly && 10>5}">test-color</p>
+
+<!-- status directive -->
+<!-- ngif case -->
+<p *ngIf="!isActive">status-online</p>
+<!-- *ngswitch case -->
+<div [ngSwitch]="status">
+    <p *ngSwitchCase="'online'">logged-in</p>
+    <p *ngSwitchCase="'offline'">logged-out</p>
+    <p *ngSwitchDefault>Unknown</p>
+</div>

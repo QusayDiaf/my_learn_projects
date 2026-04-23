@@ -1,0 +1,18 @@
+<h1>hello world</h1>
+<app-home></app-home>
+<!-- one way data binding interpoltion {{}}-->
+<p class="bg-danger">{{name}}</p> 
+<!-- this how to make the interpoltion non bindable -->
+<p ngNonBindable>{{name}}</p>
+<!-- one way data binding propraty binding []-->
+<button class="btn btn-danger" [disabled]="status">click</button>
+<p [innerHTML]="htmltag"></p>
+<!-- class binding -->
+<p [class.active]="status">{{email}}</p>
+<!-- events -->
+<input type="text" class="form-control" (keydown.Enter)="ontyping($event)" > 
+<button (click)="copy($event)" class="btn btn-danger" style="size: 40px;">copy</button>
+<p>{{text}}</p>
+<!-- two way data binding is on app-home.html file تلقى التطبيق العملي عليها غادي -->
+<!-- other thing -->
+<app-home></app-home>
