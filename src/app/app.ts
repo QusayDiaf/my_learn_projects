@@ -23,5 +23,6 @@ export class App {
   copy(c:any){
     alert("you con't copy");
   }
+  github:string ="";
 
 }
